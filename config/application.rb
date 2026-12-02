@@ -24,7 +24,7 @@ Bundler.require(*Rails.groups)
 module TestTrack
   class Application < Rails::Application
     # Initialize configuration defaults for originally generated Rails version.
-    config.load_defaults 7.2
+    config.load_defaults 8.0
 
     config.log_tags = [:host, :uuid]
 
@@ -48,12 +48,5 @@ module TestTrack
     # This will reduce the size of the load path, making `require` faster if you don't use bootsnap, or reduce the size
     # of the bootsnap cache if you use it.
     config.add_autoload_paths_to_load_path = false
-
-    config.active_support.cache_format_version = 7.1
-
-    # Rails 7.2 Default overrides
-    #
-    # TODO: We can get rid of this line once test_track is on Rails 8 (see: https://github.com/rails/rails/pull/53375)
-    config.active_job.enqueue_after_transaction_commit = :never
   end
 end
