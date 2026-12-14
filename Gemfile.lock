@@ -469,9 +469,9 @@ GEM
       base64
       websocket-extensions (>= 0.1.0)
     websocket-extensions (0.1.5)
-    with_transactional_lock (3.3.0)
-      activerecord (>= 8.0, < 8.2)
-      railties (>= 8.0, < 8.2)
+    with_transactional_lock (3.2.0)
+      activerecord (>= 7.2, < 8.2)
+      railties (>= 7.2, < 8.2)
     xpath (3.2.0)
       nokogiri (~> 1.8)
     yarjuf (2.0.0)
@@ -528,7 +528,7 @@ DEPENDENCIES
   timecop
   turbolinks
   web-console (>= 3.3.0)
-  with_transactional_lock
+  with_transactional_lock (~> 3.2.0)
 
 BUNDLED WITH
   4.0.18
