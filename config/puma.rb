@@ -4,8 +4,6 @@ threads thread_count, thread_count
 
 preload_app!
 
-rackup      DefaultRackup
-
 rails_env = ENV['RAILS_ENV'] || ENV['RACK_ENV'] || 'development'
 
 if rails_env == 'development' || ENV['PORT']
@@ -16,6 +14,6 @@ end
 
 environment rails_env
 
-on_worker_boot do
+before_worker_boot do
   ActiveRecord::Base.establish_connection
 end
